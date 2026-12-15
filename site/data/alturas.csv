@@ -166,6 +166,7 @@ sitecode,escala,tramo,rio,provincia,fecha,altura_m,nivel_alerta_m,nivel_evacuaci
 8,Andresito,Alto Paraná e Iguazú,Iguazú,Misiones,2026-12-12,1.0,10.5,13.5,0.16
 8,Andresito,Alto Paraná e Iguazú,Iguazú,Misiones,2026-12-13,1.3,10.5,13.5,0.16
 8,Andresito,Alto Paraná e Iguazú,Iguazú,Misiones,2026-12-14,1.3,10.5,13.5,0.16
+8,Andresito,Alto Paraná e Iguazú,Iguazú,Misiones,2026-12-15,1.7,10.5,13.5,0.16
 9,Puerto Iguazú,Alto Paraná e Iguazú,Paraná,Misiones,2026-07-01,16.0,25.0,28.0,9.4
 9,Puerto Iguazú,Alto Paraná e Iguazú,Paraná,Misiones,2026-07-02,18.0,25.0,28.0,9.4
 9,Puerto Iguazú,Alto Paraná e Iguazú,Paraná,Misiones,2026-07-03,19.0,25.0,28.0,9.4
@@ -333,6 +334,7 @@ sitecode,escala,tramo,rio,provincia,fecha,altura_m,nivel_alerta_m,nivel_evacuaci
 9,Puerto Iguazú,Alto Paraná e Iguazú,Paraná,Misiones,2026-12-12,24.7,25.0,28.0,9.4
 9,Puerto Iguazú,Alto Paraná e Iguazú,Paraná,Misiones,2026-12-13,25.4,25.0,28.0,9.4
 9,Puerto Iguazú,Alto Paraná e Iguazú,Paraná,Misiones,2026-12-14,26.2,25.0,28.0,9.4
+9,Puerto Iguazú,Alto Paraná e Iguazú,Paraná,Misiones,2026-12-15,27.0,25.0,28.0,9.4
 10,Libertad,Alto Paraná e Iguazú,Paraná,Misiones,2026-07-01,16.6,29.0,31.0,9.4
 10,Libertad,Alto Paraná e Iguazú,Paraná,Misiones,2026-07-02,16.2,29.0,31.0,9.4
 10,Libertad,Alto Paraná e Iguazú,Paraná,Misiones,2026-07-03,17.9,29.0,31.0,9.4
@@ -500,6 +502,7 @@ sitecode,escala,tramo,rio,provincia,fecha,altura_m,nivel_alerta_m,nivel_evacuaci
 10,Libertad,Alto Paraná e Iguazú,Paraná,Misiones,2026-12-12,23.2,29.0,31.0,9.4
 10,Libertad,Alto Paraná e Iguazú,Paraná,Misiones,2026-12-13,24.4,29.0,31.0,9.4
 10,Libertad,Alto Paraná e Iguazú,Paraná,Misiones,2026-12-14,25.3,29.0,31.0,9.4
+10,Libertad,Alto Paraná e Iguazú,Paraná,Misiones,2026-12-15,25.9,29.0,31.0,9.4
 11,El Dorado,Alto Paraná e Iguazú,Paraná,Misiones,2026-07-01,11.47,23.0,25.0,7.5
 11,El Dorado,Alto Paraná e Iguazú,Paraná,Misiones,2026-07-02,12.15,23.0,25.0,7.5
 11,El Dorado,Alto Paraná e Iguazú,Paraná,Misiones,2026-07-03,12.95,23.0,25.0,7.5
@@ -667,6 +670,7 @@ sitecode,escala,tramo,rio,provincia,fecha,altura_m,nivel_alerta_m,nivel_evacuaci
 11,El Dorado,Alto Paraná e Iguazú,Paraná,Misiones,2026-12-12,17.21,23.0,25.0,7.5
 11,El Dorado,Alto Paraná e Iguazú,Paraná,Misiones,2026-12-13,17.8,23.0,25.0,7.5
 11,El Dorado,Alto Paraná e Iguazú,Paraná,Misiones,2026-12-14,18.8,23.0,25.0,7.5
+11,El Dorado,Alto Paraná e Iguazú,Paraná,Misiones,2026-12-15,19.66,23.0,25.0,7.5
 12,Libertador,Alto Paraná e Iguazú,Paraná,Misiones,2026-07-01,9.21,14.5,15.5,5.17
 12,Libertador,Alto Paraná e Iguazú,Paraná,Misiones,2026-07-02,9.71,14.5,15.5,5.17
 12,Libertador,Alto Paraná e Iguazú,Paraná,Misiones,2026-07-03,10.31,14.5,15.5,5.17
@@ -833,6 +837,7 @@ sitecode,escala,tramo,rio,provincia,fecha,altura_m,nivel_alerta_m,nivel_evacuaci
 12,Libertador,Alto Paraná e Iguazú,Paraná,Misiones,2026-12-12,13.19,14.5,15.5,5.17
 12,Libertador,Alto Paraná e Iguazú,Paraná,Misiones,2026-12-13,13.65,14.5,15.5,5.17
 12,Libertador,Alto Paraná e Iguazú,Paraná,Misiones,2026-12-14,14.35,14.5,15.5,5.17
+12,Libertador,Alto Paraná e Iguazú,Paraná,Misiones,2026-12-15,15.45,14.5,15.5,5.17
 13,Santa Ana,Alto Paraná e Iguazú,Paraná,Misiones,2026-07-01,7.72,9.3,9.8,7.36
 13,Santa Ana,Alto Paraná e Iguazú,Paraná,Misiones,2026-07-02,7.9,9.3,9.8,7.36
 13,Santa Ana,Alto Paraná e Iguazú,Paraná,Misiones,2026-07-03,7.92,9.3,9.8,7.36
@@ -1000,6 +1005,7 @@ sitecode,escala,tramo,rio,provincia,fecha,altura_m,nivel_alerta_m,nivel_evacuaci
 13,Santa Ana,Alto Paraná e Iguazú,Paraná,Misiones,2026-12-12,8.33,9.3,9.8,7.36
 13,Santa Ana,Alto Paraná e Iguazú,Paraná,Misiones,2026-12-13,8.33,9.3,9.8,7.36
 13,Santa Ana,Alto Paraná e Iguazú,Paraná,Misiones,2026-12-14,8.33,9.3,9.8,7.36
+13,Santa Ana,Alto Paraná e Iguazú,Paraná,Misiones,2026-12-15,9.53,9.3,9.8,7.36
 14,Posadas,Alto Paraná e Iguazú,Paraná,Misiones,2026-07-01,10.11,11.0,12.0,9.8
 14,Posadas,Alto Paraná e Iguazú,Paraná,Misiones,2026-07-02,10.13,11.0,12.0,9.8
 14,Posadas,Alto Paraná e Iguazú,Paraná,Misiones,2026-07-03,10.15,11.0,12.0,9.8
@@ -1167,6 +1173,7 @@ sitecode,escala,tramo,rio,provincia,fecha,altura_m,nivel_alerta_m,nivel_evacuaci
 14,Posadas,Alto Paraná e Iguazú,Paraná,Misiones,2026-12-12,9.94,11.0,12.0,9.8
 14,Posadas,Alto Paraná e Iguazú,Paraná,Misiones,2026-12-13,9.88,11.0,12.0,9.8
 14,Posadas,Alto Paraná e Iguazú,Paraná,Misiones,2026-12-14,9.88,11.0,12.0,9.8
+14,Posadas,Alto Paraná e Iguazú,Paraná,Misiones,2026-12-15,10.35,11.0,12.0,9.8
 15,Ituzaingó,Alto Paraná e Iguazú,Paraná,Corrientes,2026-07-01,1.7,3.5,4.0,0.81
 15,Ituzaingó,Alto Paraná e Iguazú,Paraná,Corrientes,2026-07-02,1.75,3.5,4.0,0.81
 15,Ituzaingó,Alto Paraná e Iguazú,Paraná,Corrientes,2026-07-03,1.8,3.5,4.0,0.81
@@ -1334,6 +1341,7 @@ sitecode,escala,tramo,rio,provincia,fecha,altura_m,nivel_alerta_m,nivel_evacuaci
 15,Ituzaingó,Alto Paraná e Iguazú,Paraná,Corrientes,2026-12-12,3.0,3.5,4.0,0.81
 15,Ituzaingó,Alto Paraná e Iguazú,Paraná,Corrientes,2026-12-13,3.23,3.5,4.0,0.81
 15,Ituzaingó,Alto Paraná e Iguazú,Paraná,Corrientes,2026-12-14,3.52,3.5,4.0,0.81
+15,Ituzaingó,Alto Paraná e Iguazú,Paraná,Corrientes,2026-12-15,4.35,3.5,4.0,0.81
 16,Itá Ibaté,Alto Paraná e Iguazú,Paraná,Corrientes,2026-07-01,2.34,7.0,7.5,1.34
 16,Itá Ibaté,Alto Paraná e Iguazú,Paraná,Corrientes,2026-07-02,2.66,7.0,7.5,1.34
 16,Itá Ibaté,Alto Paraná e Iguazú,Paraná,Corrientes,2026-07-03,3.05,7.0,7.5,1.34
@@ -1501,6 +1509,7 @@ sitecode,escala,tramo,rio,provincia,fecha,altura_m,nivel_alerta_m,nivel_evacuaci
 16,Itá Ibaté,Alto Paraná e Iguazú,Paraná,Corrientes,2026-12-12,5.05,7.0,7.5,1.34
 16,Itá Ibaté,Alto Paraná e Iguazú,Paraná,Corrientes,2026-12-13,5.2,7.0,7.5,1.34
 16,Itá Ibaté,Alto Paraná e Iguazú,Paraná,Corrientes,2026-12-14,5.45,7.0,7.5,1.34
+16,Itá Ibaté,Alto Paraná e Iguazú,Paraná,Corrientes,2026-12-15,5.84,7.0,7.5,1.34
 17,Itatí,Alto Paraná e Iguazú,Paraná,Corrientes,2026-07-01,3.31,6.8,7.5,2.7
 17,Itatí,Alto Paraná e Iguazú,Paraná,Corrientes,2026-07-02,3.64,6.8,7.5,2.7
 17,Itatí,Alto Paraná e Iguazú,Paraná,Corrientes,2026-07-03,4.02,6.8,7.5,2.7
@@ -1668,6 +1677,7 @@ sitecode,escala,tramo,rio,provincia,fecha,altura_m,nivel_alerta_m,nivel_evacuaci
 17,Itatí,Alto Paraná e Iguazú,Paraná,Corrientes,2026-12-12,6.34,6.8,7.5,2.7
 17,Itatí,Alto Paraná e Iguazú,Paraná,Corrientes,2026-12-13,6.44,6.8,7.5,2.7
 17,Itatí,Alto Paraná e Iguazú,Paraná,Corrientes,2026-12-14,6.52,6.8,7.5,2.7
+17,Itatí,Alto Paraná e Iguazú,Paraná,Corrientes,2026-12-15,7.08,6.8,7.5,2.7
 18,Paso de la Patria,Alto Paraná e Iguazú,Paraná,Corrientes,2026-07-01,3.12,6.5,7.0,2.2
 18,Paso de la Patria,Alto Paraná e Iguazú,Paraná,Corrientes,2026-07-02,3.51,6.5,7.0,2.2
 18,Paso de la Patria,Alto Paraná e Iguazú,Paraná,Corrientes,2026-07-03,3.8,6.5,7.0,2.2
@@ -1835,6 +1845,7 @@ sitecode,escala,tramo,rio,provincia,fecha,altura_m,nivel_alerta_m,nivel_evacuaci
 18,Paso de la Patria,Alto Paraná e Iguazú,Paraná,Corrientes,2026-12-12,6.22,6.5,7.0,2.2
 18,Paso de la Patria,Alto Paraná e Iguazú,Paraná,Corrientes,2026-12-13,6.3,6.5,7.0,2.2
 18,Paso de la Patria,Alto Paraná e Iguazú,Paraná,Corrientes,2026-12-14,6.5,6.5,7.0,2.2
+18,Paso de la Patria,Alto Paraná e Iguazú,Paraná,Corrientes,2026-12-15,6.92,6.5,7.0,2.2
 19,Corrientes,Alto Paraná e Iguazú,Paraná,Corrientes,2026-07-01,3.29,6.5,7.0,1.83
 19,Corrientes,Alto Paraná e Iguazú,Paraná,Corrientes,2026-07-02,3.45,6.5,7.0,1.83
 19,Corrientes,Alto Paraná e Iguazú,Paraná,Corrientes,2026-07-03,3.73,6.5,7.0,1.83
@@ -2002,6 +2013,7 @@ sitecode,escala,tramo,rio,provincia,fecha,altura_m,nivel_alerta_m,nivel_evacuaci
 19,Corrientes,Alto Paraná e Iguazú,Paraná,Corrientes,2026-12-12,6.12,6.5,7.0,1.83
 19,Corrientes,Alto Paraná e Iguazú,Paraná,Corrientes,2026-12-13,6.19,6.5,7.0,1.83
 19,Corrientes,Alto Paraná e Iguazú,Paraná,Corrientes,2026-12-14,6.29,6.5,7.0,1.83
+19,Corrientes,Alto Paraná e Iguazú,Paraná,Corrientes,2026-12-15,6.68,6.5,7.0,1.83
 20,Barranqueras,Paraná medio e inferior,Riacho Barranqueras,Chaco,2026-07-01,3.2,6.0,6.5,1.93
 20,Barranqueras,Paraná medio e inferior,Riacho Barranqueras,Chaco,2026-07-02,3.37,6.0,6.5,1.93
 20,Barranqueras,Paraná medio e inferior,Riacho Barranqueras,Chaco,2026-07-03,3.64,6.0,6.5,1.93
@@ -2169,6 +2181,7 @@ sitecode,escala,tramo,rio,provincia,fecha,altura_m,nivel_alerta_m,nivel_evacuaci
 20,Barranqueras,Paraná medio e inferior,Riacho Barranqueras,Chaco,2026-12-12,5.99,6.0,6.5,1.93
 20,Barranqueras,Paraná medio e inferior,Riacho Barranqueras,Chaco,2026-12-13,6.11,6.0,6.5,1.93
 20,Barranqueras,Paraná medio e inferior,Riacho Barranqueras,Chaco,2026-12-14,6.3,6.0,6.5,1.93
+20,Barranqueras,Paraná medio e inferior,Riacho Barranqueras,Chaco,2026-12-15,6.56,6.0,6.5,1.93
 21,Empedrado,Paraná medio e inferior,Paraná,Corrientes,2026-07-01,2.9,6.5,6.7,2.8
 21,Empedrado,Paraná medio e inferior,Paraná,Corrientes,2026-07-02,2.9,6.5,6.7,2.8
 21,Empedrado,Paraná medio e inferior,Paraná,Corrientes,2026-07-03,3.3,6.5,6.7,2.8
@@ -2336,6 +2349,7 @@ sitecode,escala,tramo,rio,provincia,fecha,altura_m,nivel_alerta_m,nivel_evacuaci
 21,Empedrado,Paraná medio e inferior,Paraná,Corrientes,2026-12-12,5.47,6.5,6.7,2.8
 21,Empedrado,Paraná medio e inferior,Paraná,Corrientes,2026-12-13,5.47,6.5,6.7,2.8
 21,Empedrado,Paraná medio e inferior,Paraná,Corrientes,2026-12-14,5.5,6.5,6.7,2.8
+21,Empedrado,Paraná medio e inferior,Paraná,Corrientes,2026-12-15,5.72,6.5,6.7,2.8
 22,Bella Vista,Paraná medio e inferior,Paraná,Corrientes,2026-07-01,3.05,6.0,6.4,3.0
 22,Bella Vista,Paraná medio e inferior,Paraná,Corrientes,2026-07-02,3.16,6.0,6.4,3.0
 22,Bella Vista,Paraná medio e inferior,Paraná,Corrientes,2026-07-03,3.42,6.0,6.4,3.0
@@ -2503,6 +2517,7 @@ sitecode,escala,tramo,rio,provincia,fecha,altura_m,nivel_alerta_m,nivel_evacuaci
 22,Bella Vista,Paraná medio e inferior,Paraná,Corrientes,2026-12-12,5.85,6.0,6.4,3.0
 22,Bella Vista,Paraná medio e inferior,Paraná,Corrientes,2026-12-13,5.87,6.0,6.4,3.0
 22,Bella Vista,Paraná medio e inferior,Paraná,Corrientes,2026-12-14,5.91,6.0,6.4,3.0
+22,Bella Vista,Paraná medio e inferior,Paraná,Corrientes,2026-12-15,5.95,6.0,6.4,3.0
 23,Goya,Paraná medio e inferior,Paraná,Corrientes,2026-07-01,3.04,5.2,5.7,2.23
 23,Goya,Paraná medio e inferior,Paraná,Corrientes,2026-07-02,3.04,5.2,5.7,2.23
 23,Goya,Paraná medio e inferior,Paraná,Corrientes,2026-07-03,3.22,5.2,5.7,2.23
@@ -2670,6 +2685,7 @@ sitecode,escala,tramo,rio,provincia,fecha,altura_m,nivel_alerta_m,nivel_evacuaci
 23,Goya,Paraná medio e inferior,Paraná,Corrientes,2026-12-12,5.47,5.2,5.7,2.23
 23,Goya,Paraná medio e inferior,Paraná,Corrientes,2026-12-13,5.48,5.2,5.7,2.23
 23,Goya,Paraná medio e inferior,Paraná,Corrientes,2026-12-14,5.5,5.2,5.7,2.23
+23,Goya,Paraná medio e inferior,Paraná,Corrientes,2026-12-15,5.5,5.2,5.7,2.23
 24,Reconquista,Paraná medio e inferior,San Javier,Santa Fe,2026-07-01,2.73,5.1,5.3,2.18
 24,Reconquista,Paraná medio e inferior,San Javier,Santa Fe,2026-07-02,2.75,5.1,5.3,2.18
 24,Reconquista,Paraná medio e inferior,San Javier,Santa Fe,2026-07-03,2.85,5.1,5.3,2.18
@@ -2837,6 +2853,7 @@ sitecode,escala,tramo,rio,provincia,fecha,altura_m,nivel_alerta_m,nivel_evacuaci
 24,Reconquista,Paraná medio e inferior,San Javier,Santa Fe,2026-12-12,5.22,5.1,5.3,2.18
 24,Reconquista,Paraná medio e inferior,San Javier,Santa Fe,2026-12-13,5.2,5.1,5.3,2.18
 24,Reconquista,Paraná medio e inferior,San Javier,Santa Fe,2026-12-14,5.22,5.1,5.3,2.18
+24,Reconquista,Paraná medio e inferior,San Javier,Santa Fe,2026-12-15,5.22,5.1,5.3,2.18
 25,Esquina,Paraná medio e inferior,Paraná,Corrientes,2026-07-01,2.62,5.0,5.4,2.2
 25,Esquina,Paraná medio e inferior,Paraná,Corrientes,2026-07-02,2.64,5.0,5.4,2.2
 25,Esquina,Paraná medio e inferior,Paraná,Corrientes,2026-07-03,2.69,5.0,5.4,2.2
@@ -3004,6 +3021,7 @@ sitecode,escala,tramo,rio,provincia,fecha,altura_m,nivel_alerta_m,nivel_evacuaci
 25,Esquina,Paraná medio e inferior,Paraná,Corrientes,2026-12-12,5.15,5.0,5.4,2.2
 25,Esquina,Paraná medio e inferior,Paraná,Corrientes,2026-12-13,5.14,5.0,5.4,2.2
 25,Esquina,Paraná medio e inferior,Paraná,Corrientes,2026-12-14,5.23,5.0,5.4,2.2
+25,Esquina,Paraná medio e inferior,Paraná,Corrientes,2026-12-15,5.2,5.0,5.4,2.2
 26,La Paz,Paraná medio e inferior,Paraná,Entre Ríos,2026-07-01,3.15,5.8,6.15,2.38
 26,La Paz,Paraná medio e inferior,Paraná,Entre Ríos,2026-07-02,3.18,5.8,6.15,2.38
 26,La Paz,Paraná medio e inferior,Paraná,Entre Ríos,2026-07-03,3.22,5.8,6.15,2.38
@@ -3171,6 +3189,7 @@ sitecode,escala,tramo,rio,provincia,fecha,altura_m,nivel_alerta_m,nivel_evacuaci
 26,La Paz,Paraná medio e inferior,Paraná,Entre Ríos,2026-12-12,5.9,5.8,6.15,2.38
 26,La Paz,Paraná medio e inferior,Paraná,Entre Ríos,2026-12-13,5.9,5.8,6.15,2.38
 26,La Paz,Paraná medio e inferior,Paraná,Entre Ríos,2026-12-14,5.97,5.8,6.15,2.38
+26,La Paz,Paraná medio e inferior,Paraná,Entre Ríos,2026-12-15,5.98,5.8,6.15,2.38
 27,Santa Elena,Paraná medio e inferior,Paraná,Entre Ríos,2026-07-01,3.1,6.9,7.25,2.54
 27,Santa Elena,Paraná medio e inferior,Paraná,Entre Ríos,2026-07-02,3.1,6.9,7.25,2.54
 27,Santa Elena,Paraná medio e inferior,Paraná,Entre Ríos,2026-07-03,3.14,6.9,7.25,2.54
@@ -3338,6 +3357,7 @@ sitecode,escala,tramo,rio,provincia,fecha,altura_m,nivel_alerta_m,nivel_evacuaci
 27,Santa Elena,Paraná medio e inferior,Paraná,Entre Ríos,2026-12-12,5.74,6.9,7.25,2.54
 27,Santa Elena,Paraná medio e inferior,Paraná,Entre Ríos,2026-12-13,5.74,6.9,7.25,2.54
 27,Santa Elena,Paraná medio e inferior,Paraná,Entre Ríos,2026-12-14,5.75,6.9,7.25,2.54
+27,Santa Elena,Paraná medio e inferior,Paraná,Entre Ríos,2026-12-15,5.77,6.9,7.25,2.54
 28,Hernandarias,Paraná medio e inferior,Paraná,Entre Ríos,2026-07-01,2.65,5.5,6.0,2.18
 28,Hernandarias,Paraná medio e inferior,Paraná,Entre Ríos,2026-07-02,2.67,5.5,6.0,2.18
 28,Hernandarias,Paraná medio e inferior,Paraná,Entre Ríos,2026-07-03,2.73,5.5,6.0,2.18
@@ -3500,6 +3520,7 @@ sitecode,escala,tramo,rio,provincia,fecha,altura_m,nivel_alerta_m,nivel_evacuaci
 28,Hernandarias,Paraná medio e inferior,Paraná,Entre Ríos,2026-12-12,5.5,5.5,6.0,2.18
 28,Hernandarias,Paraná medio e inferior,Paraná,Entre Ríos,2026-12-13,5.5,5.5,6.0,2.18
 28,Hernandarias,Paraná medio e inferior,Paraná,Entre Ríos,2026-12-14,5.5,5.5,6.0,2.18
+28,Hernandarias,Paraná medio e inferior,Paraná,Entre Ríos,2026-12-15,5.55,5.5,6.0,2.18
 29,Paraná,Paraná medio e inferior,Paraná,Entre Ríos,2026-07-01,2.2,4.7,5.0,1.61
 29,Paraná,Paraná medio e inferior,Paraná,Entre Ríos,2026-07-02,2.22,4.7,5.0,1.61
 29,Paraná,Paraná medio e inferior,Paraná,Entre Ríos,2026-07-03,2.25,4.7,5.0,1.61
@@ -3667,6 +3688,7 @@ sitecode,escala,tramo,rio,provincia,fecha,altura_m,nivel_alerta_m,nivel_evacuaci
 29,Paraná,Paraná medio e inferior,Paraná,Entre Ríos,2026-12-12,5.06,4.7,5.0,1.61
 29,Paraná,Paraná medio e inferior,Paraná,Entre Ríos,2026-12-13,5.07,4.7,5.0,1.61
 29,Paraná,Paraná medio e inferior,Paraná,Entre Ríos,2026-12-14,5.09,4.7,5.0,1.61
+29,Paraná,Paraná medio e inferior,Paraná,Entre Ríos,2026-12-15,5.09,4.7,5.0,1.61
 30,Santa Fe,Paraná medio e inferior,Paraná,Santa Fe,2026-07-01,2.38,5.3,5.7,2.0
 30,Santa Fe,Paraná medio e inferior,Paraná,Santa Fe,2026-07-02,2.38,5.3,5.7,2.0
 30,Santa Fe,Paraná medio e inferior,Paraná,Santa Fe,2026-07-03,2.45,5.3,5.7,2.0
@@ -3834,6 +3856,7 @@ sitecode,escala,tramo,rio,provincia,fecha,altura_m,nivel_alerta_m,nivel_evacuaci
 30,Santa Fe,Paraná medio e inferior,Paraná,Santa Fe,2026-12-12,5.18,5.3,5.7,2.0
 30,Santa Fe,Paraná medio e inferior,Paraná,Santa Fe,2026-12-13,5.19,5.3,5.7,2.0
 30,Santa Fe,Paraná medio e inferior,Paraná,Santa Fe,2026-12-14,5.22,5.3,5.7,2.0
+30,Santa Fe,Paraná medio e inferior,Paraná,Santa Fe,2026-12-15,5.21,5.3,5.7,2.0
 31,Diamante,Paraná medio e inferior,Paraná,Entre Ríos,2026-07-01,2.53,5.3,5.5,2.4
 31,Diamante,Paraná medio e inferior,Paraná,Entre Ríos,2026-07-02,2.57,5.3,5.5,2.4
 31,Diamante,Paraná medio e inferior,Paraná,Entre Ríos,2026-07-03,2.6,5.3,5.5,2.4
@@ -4001,6 +4024,7 @@ sitecode,escala,tramo,rio,provincia,fecha,altura_m,nivel_alerta_m,nivel_evacuaci
 31,Diamante,Paraná medio e inferior,Paraná,Entre Ríos,2026-12-12,5.45,5.3,5.5,2.4
 31,Diamante,Paraná medio e inferior,Paraná,Entre Ríos,2026-12-13,5.45,5.3,5.5,2.4
 31,Diamante,Paraná medio e inferior,Paraná,Entre Ríos,2026-12-14,5.47,5.3,5.5,2.4
+31,Diamante,Paraná medio e inferior,Paraná,Entre Ríos,2026-12-15,5.46,5.3,5.5,2.4
 32,Victoria,Paraná medio e inferior,Victoria,Entre Ríos,2026-07-01,3.03,4.6,5.9,2.48
 32,Victoria,Paraná medio e inferior,Victoria,Entre Ríos,2026-07-02,3.03,4.6,5.9,2.48
 32,Victoria,Paraná medio e inferior,Victoria,Entre Ríos,2026-07-03,3.04,4.6,5.9,2.48
@@ -4168,6 +4192,7 @@ sitecode,escala,tramo,rio,provincia,fecha,altura_m,nivel_alerta_m,nivel_evacuaci
 32,Victoria,Paraná medio e inferior,Victoria,Entre Ríos,2026-12-12,5.26,4.6,5.9,2.48
 32,Victoria,Paraná medio e inferior,Victoria,Entre Ríos,2026-12-13,5.16,4.6,5.9,2.48
 32,Victoria,Paraná medio e inferior,Victoria,Entre Ríos,2026-12-14,5.24,4.6,5.9,2.48
+32,Victoria,Paraná medio e inferior,Victoria,Entre Ríos,2026-12-15,5.27,4.6,5.9,2.48
 33,San Lorenzo (San Martín),Paraná medio e inferior,Paraná,Santa Fe,2026-07-01,2.16,5.2,5.7,1.78
 33,San Lorenzo (San Martín),Paraná medio e inferior,Paraná,Santa Fe,2026-07-02,2.21,5.2,5.7,1.78
 33,San Lorenzo (San Martín),Paraná medio e inferior,Paraná,Santa Fe,2026-07-03,2.33,5.2,5.7,1.78
@@ -4335,6 +4360,7 @@ sitecode,escala,tramo,rio,provincia,fecha,altura_m,nivel_alerta_m,nivel_evacuaci
 33,San Lorenzo (San Martín),Paraná medio e inferior,Paraná,Santa Fe,2026-12-12,5.26,5.2,5.7,1.78
 33,San Lorenzo (San Martín),Paraná medio e inferior,Paraná,Santa Fe,2026-12-13,5.22,5.2,5.7,1.78
 33,San Lorenzo (San Martín),Paraná medio e inferior,Paraná,Santa Fe,2026-12-14,5.24,5.2,5.7,1.78
+33,San Lorenzo (San Martín),Paraná medio e inferior,Paraná,Santa Fe,2026-12-15,5.24,5.2,5.7,1.78
 34,Rosario,Paraná medio e inferior,Paraná,Santa Fe,2026-07-01,2.06,5.0,5.25,1.64
 34,Rosario,Paraná medio e inferior,Paraná,Santa Fe,2026-07-02,2.06,5.0,5.25,1.64
 34,Rosario,Paraná medio e inferior,Paraná,Santa Fe,2026-07-03,2.09,5.0,5.25,1.64
@@ -4502,6 +4528,7 @@ sitecode,escala,tramo,rio,provincia,fecha,altura_m,nivel_alerta_m,nivel_evacuaci
 34,Rosario,Paraná medio e inferior,Paraná,Santa Fe,2026-12-12,4.86,5.0,5.25,1.64
 34,Rosario,Paraná medio e inferior,Paraná,Santa Fe,2026-12-13,4.87,5.0,5.25,1.64
 34,Rosario,Paraná medio e inferior,Paraná,Santa Fe,2026-12-14,4.89,5.0,5.25,1.64
+34,Rosario,Paraná medio e inferior,Paraná,Santa Fe,2026-12-15,4.85,5.0,5.25,1.64
 35,Villa Constitución,Paraná medio e inferior,Paraná,Santa Fe,2026-07-01,1.55,4.0,4.5,1.3
 35,Villa Constitución,Paraná medio e inferior,Paraná,Santa Fe,2026-07-02,1.56,4.0,4.5,1.3
 35,Villa Constitución,Paraná medio e inferior,Paraná,Santa Fe,2026-07-03,1.93,4.0,4.5,1.3
@@ -4669,6 +4696,7 @@ sitecode,escala,tramo,rio,provincia,fecha,altura_m,nivel_alerta_m,nivel_evacuaci
 35,Villa Constitución,Paraná medio e inferior,Paraná,Santa Fe,2026-12-12,4.13,4.0,4.5,1.3
 35,Villa Constitución,Paraná medio e inferior,Paraná,Santa Fe,2026-12-13,4.14,4.0,4.5,1.3
 35,Villa Constitución,Paraná medio e inferior,Paraná,Santa Fe,2026-12-14,4.11,4.0,4.5,1.3
+35,Villa Constitución,Paraná medio e inferior,Paraná,Santa Fe,2026-12-15,4.11,4.0,4.5,1.3
 36,San Nicolás,Paraná medio e inferior,Paraná,Buenos Aires,2026-07-01,1.42,4.2,5.0,1.35
 36,San Nicolás,Paraná medio e inferior,Paraná,Buenos Aires,2026-07-02,1.38,4.2,5.0,1.35
 36,San Nicolás,Paraná medio e inferior,Paraná,Buenos Aires,2026-07-03,1.79,4.2,5.0,1.35
@@ -4836,6 +4864,7 @@ sitecode,escala,tramo,rio,provincia,fecha,altura_m,nivel_alerta_m,nivel_evacuaci
 36,San Nicolás,Paraná medio e inferior,Paraná,Buenos Aires,2026-12-12,3.74,4.2,5.0,1.35
 36,San Nicolás,Paraná medio e inferior,Paraná,Buenos Aires,2026-12-13,3.82,4.2,5.0,1.35
 36,San Nicolás,Paraná medio e inferior,Paraná,Buenos Aires,2026-12-14,3.78,4.2,5.0,1.35
+36,San Nicolás,Paraná medio e inferior,Paraná,Buenos Aires,2026-12-15,3.74,4.2,5.0,1.35
 37,Ramallo,Paraná medio e inferior,Paraná,Buenos Aires,2026-07-01,1.22,3.5,4.0,1.1
 37,Ramallo,Paraná medio e inferior,Paraná,Buenos Aires,2026-07-02,1.09,3.5,4.0,1.1
 37,Ramallo,Paraná medio e inferior,Paraná,Buenos Aires,2026-07-03,1.63,3.5,4.0,1.1
@@ -5003,6 +5032,7 @@ sitecode,escala,tramo,rio,provincia,fecha,altura_m,nivel_alerta_m,nivel_evacuaci
 37,Ramallo,Paraná medio e inferior,Paraná,Buenos Aires,2026-12-12,3.47,3.5,4.0,1.1
 37,Ramallo,Paraná medio e inferior,Paraná,Buenos Aires,2026-12-13,3.48,3.5,4.0,1.1
 37,Ramallo,Paraná medio e inferior,Paraná,Buenos Aires,2026-12-14,3.48,3.5,4.0,1.1
+37,Ramallo,Paraná medio e inferior,Paraná,Buenos Aires,2026-12-15,3.4,3.5,4.0,1.1
 38,San Pedro,Paraná medio e inferior,Paraná,Buenos Aires,2026-07-01,1.1,3.4,3.6,0.84
 38,San Pedro,Paraná medio e inferior,Paraná,Buenos Aires,2026-07-02,1.15,3.4,3.6,0.84
 38,San Pedro,Paraná medio e inferior,Paraná,Buenos Aires,2026-07-03,1.66,3.4,3.6,0.84
@@ -5170,6 +5200,7 @@ sitecode,escala,tramo,rio,provincia,fecha,altura_m,nivel_alerta_m,nivel_evacuaci
 38,San Pedro,Paraná medio e inferior,Paraná,Buenos Aires,2026-12-12,2.89,3.4,3.6,0.84
 38,San Pedro,Paraná medio e inferior,Paraná,Buenos Aires,2026-12-13,2.86,3.4,3.6,0.84
 38,San Pedro,Paraná medio e inferior,Paraná,Buenos Aires,2026-12-14,2.82,3.4,3.6,0.84
+38,San Pedro,Paraná medio e inferior,Paraná,Buenos Aires,2026-12-15,2.76,3.4,3.6,0.84
 39,Baradero,Paraná medio e inferior,Baradero,Buenos Aires,2026-07-01,1.0,2.7,3.1,0.7
 39,Baradero,Paraná medio e inferior,Baradero,Buenos Aires,2026-07-02,0.8,2.7,3.1,0.7
 39,Baradero,Paraná medio e inferior,Baradero,Buenos Aires,2026-07-03,1.4,2.7,3.1,0.7
@@ -5337,6 +5368,7 @@ sitecode,escala,tramo,rio,provincia,fecha,altura_m,nivel_alerta_m,nivel_evacuaci
 39,Baradero,Paraná medio e inferior,Baradero,Buenos Aires,2026-12-12,2.6,2.7,3.1,0.7
 39,Baradero,Paraná medio e inferior,Baradero,Buenos Aires,2026-12-13,2.6,2.7,3.1,0.7
 39,Baradero,Paraná medio e inferior,Baradero,Buenos Aires,2026-12-14,2.6,2.7,3.1,0.7
+39,Baradero,Paraná medio e inferior,Baradero,Buenos Aires,2026-12-15,2.6,2.7,3.1,0.7
 40,Zárate,Delta y Río de la Plata,Paraná de las Palmas,Buenos Aires,2026-07-01,0.26,2.0,2.2,0.25
 40,Zárate,Delta y Río de la Plata,Paraná de las Palmas,Buenos Aires,2026-07-02,1.59,2.0,2.2,0.25
 40,Zárate,Delta y Río de la Plata,Paraná de las Palmas,Buenos Aires,2026-07-03,1.04,2.0,2.2,0.25
@@ -5502,6 +5534,7 @@ sitecode,escala,tramo,rio,provincia,fecha,altura_m,nivel_alerta_m,nivel_evacuaci
 40,Zárate,Delta y Río de la Plata,Paraná de las Palmas,Buenos Aires,2026-12-12,1.66,2.0,2.2,0.25
 40,Zárate,Delta y Río de la Plata,Paraná de las Palmas,Buenos Aires,2026-12-13,1.5,2.0,2.2,0.25
 40,Zárate,Delta y Río de la Plata,Paraná de las Palmas,Buenos Aires,2026-12-14,0.94,2.0,2.2,0.25
+40,Zárate,Delta y Río de la Plata,Paraná de las Palmas,Buenos Aires,2026-12-15,1.32,2.0,2.2,0.25
 41,Campana,Delta y Río de la Plata,Paraná de las Palmas,Buenos Aires,2026-07-01,0.1,2.2,2.45,
 41,Campana,Delta y Río de la Plata,Paraná de las Palmas,Buenos Aires,2026-07-02,1.2,2.2,2.45,
 41,Campana,Delta y Río de la Plata,Paraná de las Palmas,Buenos Aires,2026-07-03,0.6,2.2,2.45,
@@ -5669,6 +5702,7 @@ sitecode,escala,tramo,rio,provincia,fecha,altura_m,nivel_alerta_m,nivel_evacuaci
 41,Campana,Delta y Río de la Plata,Paraná de las Palmas,Buenos Aires,2026-12-12,1.25,2.2,2.45,
 41,Campana,Delta y Río de la Plata,Paraná de las Palmas,Buenos Aires,2026-12-13,1.0,2.2,2.45,
 41,Campana,Delta y Río de la Plata,Paraná de las Palmas,Buenos Aires,2026-12-14,0.7,2.2,2.45,
+41,Campana,Delta y Río de la Plata,Paraná de las Palmas,Buenos Aires,2026-12-15,0.9,2.2,2.45,
 42,Escobar,Delta y Río de la Plata,Paraná de las Palmas,Buenos Aires,2026-07-01,0.3,3.0,3.5,0.2
 42,Escobar,Delta y Río de la Plata,Paraná de las Palmas,Buenos Aires,2026-07-02,0.9,3.0,3.5,0.2
 42,Escobar,Delta y Río de la Plata,Paraná de las Palmas,Buenos Aires,2026-07-03,1.4,3.0,3.5,0.2
@@ -5836,6 +5870,7 @@ sitecode,escala,tramo,rio,provincia,fecha,altura_m,nivel_alerta_m,nivel_evacuaci
 42,Escobar,Delta y Río de la Plata,Paraná de las Palmas,Buenos Aires,2026-12-12,1.0,3.0,3.5,0.2
 42,Escobar,Delta y Río de la Plata,Paraná de las Palmas,Buenos Aires,2026-12-13,1.2,3.0,3.5,0.2
 42,Escobar,Delta y Río de la Plata,Paraná de las Palmas,Buenos Aires,2026-12-14,0.9,3.0,3.5,0.2
+42,Escobar,Delta y Río de la Plata,Paraná de las Palmas,Buenos Aires,2026-12-15,0.7,3.0,3.5,0.2
 43,Villa Paranacito,Delta y Río de la Plata,Delta entrerriano,Entre Ríos,2026-07-01,1.08,2.3,2.6,1.1
 43,Villa Paranacito,Delta y Río de la Plata,Delta entrerriano,Entre Ríos,2026-07-02,1.38,2.3,2.6,1.1
 43,Villa Paranacito,Delta y Río de la Plata,Delta entrerriano,Entre Ríos,2026-07-03,1.9,2.3,2.6,1.1
@@ -6003,6 +6038,7 @@ sitecode,escala,tramo,rio,provincia,fecha,altura_m,nivel_alerta_m,nivel_evacuaci
 43,Villa Paranacito,Delta y Río de la Plata,Delta entrerriano,Entre Ríos,2026-12-12,1.84,2.3,2.6,1.1
 43,Villa Paranacito,Delta y Río de la Plata,Delta entrerriano,Entre Ríos,2026-12-13,1.56,2.3,2.6,1.1
 43,Villa Paranacito,Delta y Río de la Plata,Delta entrerriano,Entre Ríos,2026-12-14,1.62,2.3,2.6,1.1
+43,Villa Paranacito,Delta y Río de la Plata,Delta entrerriano,Entre Ríos,2026-12-15,1.45,2.3,2.6,1.1
 44,Canal Nuevo,Delta y Río de la Plata,Delta entrerriano,Entre Ríos,2026-07-01,1.6,2.85,3.0,1.0
 44,Canal Nuevo,Delta y Río de la Plata,Delta entrerriano,Entre Ríos,2026-07-02,1.84,2.85,3.0,1.0
 44,Canal Nuevo,Delta y Río de la Plata,Delta entrerriano,Entre Ríos,2026-07-03,2.22,2.85,3.0,1.0
@@ -6170,6 +6206,7 @@ sitecode,escala,tramo,rio,provincia,fecha,altura_m,nivel_alerta_m,nivel_evacuaci
 44,Canal Nuevo,Delta y Río de la Plata,Delta entrerriano,Entre Ríos,2026-12-12,1.97,2.85,3.0,1.0
 44,Canal Nuevo,Delta y Río de la Plata,Delta entrerriano,Entre Ríos,2026-12-13,2.0,2.85,3.0,1.0
 44,Canal Nuevo,Delta y Río de la Plata,Delta entrerriano,Entre Ríos,2026-12-14,2.0,2.85,3.0,1.0
+44,Canal Nuevo,Delta y Río de la Plata,Delta entrerriano,Entre Ríos,2026-12-15,1.9,2.85,3.0,1.0
 45,Ibicuy,Delta y Río de la Plata,Paraná Ibicuy,Entre Ríos,2026-07-01,0.25,2.0,2.3,0.4
 45,Ibicuy,Delta y Río de la Plata,Paraná Ibicuy,Entre Ríos,2026-07-02,0.6,2.0,2.3,0.4
 45,Ibicuy,Delta y Río de la Plata,Paraná Ibicuy,Entre Ríos,2026-07-03,0.8,2.0,2.3,0.4
@@ -6337,6 +6374,7 @@ sitecode,escala,tramo,rio,provincia,fecha,altura_m,nivel_alerta_m,nivel_evacuaci
 45,Ibicuy,Delta y Río de la Plata,Paraná Ibicuy,Entre Ríos,2026-12-12,1.7,2.0,2.3,0.4
 45,Ibicuy,Delta y Río de la Plata,Paraná Ibicuy,Entre Ríos,2026-12-13,1.6,2.0,2.3,0.4
 45,Ibicuy,Delta y Río de la Plata,Paraná Ibicuy,Entre Ríos,2026-12-14,1.6,2.0,2.3,0.4
+45,Ibicuy,Delta y Río de la Plata,Paraná Ibicuy,Entre Ríos,2026-12-15,1.6,2.0,2.3,0.4
 46,Puerto Ruiz,Delta y Río de la Plata,Gualeguay,Entre Ríos,2026-07-01,1.06,4.5,5.0,0.8
 46,Puerto Ruiz,Delta y Río de la Plata,Gualeguay,Entre Ríos,2026-07-02,1.06,4.5,5.0,0.8
 46,Puerto Ruiz,Delta y Río de la Plata,Gualeguay,Entre Ríos,2026-07-03,1.62,4.5,5.0,0.8
@@ -6504,6 +6542,7 @@ sitecode,escala,tramo,rio,provincia,fecha,altura_m,nivel_alerta_m,nivel_evacuaci
 46,Puerto Ruiz,Delta y Río de la Plata,Gualeguay,Entre Ríos,2026-12-12,4.0,4.5,5.0,0.8
 46,Puerto Ruiz,Delta y Río de la Plata,Gualeguay,Entre Ríos,2026-12-13,3.9,4.5,5.0,0.8
 46,Puerto Ruiz,Delta y Río de la Plata,Gualeguay,Entre Ríos,2026-12-14,3.96,4.5,5.0,0.8
+46,Puerto Ruiz,Delta y Río de la Plata,Gualeguay,Entre Ríos,2026-12-15,3.96,4.5,5.0,0.8
 47,Martín García,Delta y Río de la Plata,Río de la Plata,Buenos Aires,2026-07-04,1.08,2.5,5.0,0.2
 47,Martín García,Delta y Río de la Plata,Río de la Plata,Buenos Aires,2026-07-05,1.39,2.5,5.0,0.2
 47,Martín García,Delta y Río de la Plata,Río de la Plata,Buenos Aires,2026-07-06,0.93,2.5,5.0,0.2
@@ -6657,6 +6696,7 @@ sitecode,escala,tramo,rio,provincia,fecha,altura_m,nivel_alerta_m,nivel_evacuaci
 47,Martín García,Delta y Río de la Plata,Río de la Plata,Buenos Aires,2026-12-10,1.42,2.5,5.0,0.2
 47,Martín García,Delta y Río de la Plata,Río de la Plata,Buenos Aires,2026-12-13,1.6,2.5,5.0,0.2
 47,Martín García,Delta y Río de la Plata,Río de la Plata,Buenos Aires,2026-12-14,1.25,2.5,5.0,0.2
+47,Martín García,Delta y Río de la Plata,Río de la Plata,Buenos Aires,2026-12-15,1.6,2.5,5.0,0.2
 48,Guazucito,Delta y Río de la Plata,Paraná Guazú,Buenos Aires,2026-07-01,0.9,2.2,2.4,0.3
 48,Guazucito,Delta y Río de la Plata,Paraná Guazú,Buenos Aires,2026-07-02,1.9,2.2,2.4,0.3
 48,Guazucito,Delta y Río de la Plata,Paraná Guazú,Buenos Aires,2026-07-03,1.6,2.2,2.4,0.3
@@ -6823,6 +6863,7 @@ sitecode,escala,tramo,rio,provincia,fecha,altura_m,nivel_alerta_m,nivel_evacuaci
 48,Guazucito,Delta y Río de la Plata,Paraná Guazú,Buenos Aires,2026-12-12,1.6,2.2,2.4,0.3
 48,Guazucito,Delta y Río de la Plata,Paraná Guazú,Buenos Aires,2026-12-13,1.6,2.2,2.4,0.3
 48,Guazucito,Delta y Río de la Plata,Paraná Guazú,Buenos Aires,2026-12-14,1.3,2.2,2.4,0.3
+48,Guazucito,Delta y Río de la Plata,Paraná Guazú,Buenos Aires,2026-12-15,1.45,2.2,2.4,0.3
 49,Tigre,Delta y Río de la Plata,Luján,Buenos Aires,2026-07-01,0.4,3.3,3.8,0.3
 49,Tigre,Delta y Río de la Plata,Luján,Buenos Aires,2026-07-02,2.2,3.3,3.8,0.3
 49,Tigre,Delta y Río de la Plata,Luján,Buenos Aires,2026-07-03,0.8,3.3,3.8,0.3
@@ -6990,6 +7031,7 @@ sitecode,escala,tramo,rio,provincia,fecha,altura_m,nivel_alerta_m,nivel_evacuaci
 49,Tigre,Delta y Río de la Plata,Luján,Buenos Aires,2026-12-12,1.7,3.3,3.8,0.3
 49,Tigre,Delta y Río de la Plata,Luján,Buenos Aires,2026-12-13,1.6,3.3,3.8,0.3
 49,Tigre,Delta y Río de la Plata,Luján,Buenos Aires,2026-12-14,1.1,3.3,3.8,0.3
+49,Tigre,Delta y Río de la Plata,Luján,Buenos Aires,2026-12-15,0.6,3.3,3.8,0.3
 50,Dique Luján,Delta y Río de la Plata,Luján,Buenos Aires,2026-07-01,0.5,2.3,2.8,0.3
 50,Dique Luján,Delta y Río de la Plata,Luján,Buenos Aires,2026-07-02,1.0,2.3,2.8,0.3
 50,Dique Luján,Delta y Río de la Plata,Luján,Buenos Aires,2026-07-03,1.0,2.3,2.8,0.3
@@ -7157,6 +7199,7 @@ sitecode,escala,tramo,rio,provincia,fecha,altura_m,nivel_alerta_m,nivel_evacuaci
 50,Dique Luján,Delta y Río de la Plata,Luján,Buenos Aires,2026-12-12,1.55,2.3,2.8,0.3
 50,Dique Luján,Delta y Río de la Plata,Luján,Buenos Aires,2026-12-13,1.4,2.3,2.8,0.3
 50,Dique Luján,Delta y Río de la Plata,Luján,Buenos Aires,2026-12-14,0.8,2.3,2.8,0.3
+50,Dique Luján,Delta y Río de la Plata,Luján,Buenos Aires,2026-12-15,1.2,2.3,2.8,0.3
 51,Chaná Miní,Delta y Río de la Plata,Chaná,Buenos Aires,2026-07-01,1.6,3.2,3.8,1.0
 51,Chaná Miní,Delta y Río de la Plata,Chaná,Buenos Aires,2026-07-02,2.8,3.2,3.8,1.0
 51,Chaná Miní,Delta y Río de la Plata,Chaná,Buenos Aires,2026-07-03,1.9,3.2,3.8,1.0
@@ -7324,6 +7367,7 @@ sitecode,escala,tramo,rio,provincia,fecha,altura_m,nivel_alerta_m,nivel_evacuaci
 51,Chaná Miní,Delta y Río de la Plata,Chaná,Buenos Aires,2026-12-12,2.3,3.2,3.8,1.0
 51,Chaná Miní,Delta y Río de la Plata,Chaná,Buenos Aires,2026-12-13,1.8,3.2,3.8,1.0
 51,Chaná Miní,Delta y Río de la Plata,Chaná,Buenos Aires,2026-12-14,2.0,3.2,3.8,1.0
+51,Chaná Miní,Delta y Río de la Plata,Chaná,Buenos Aires,2026-12-15,2.0,3.2,3.8,1.0
 52,San Fernando,Delta y Río de la Plata,Luján,Buenos Aires,2026-07-01,2.3,3.0,3.5,0.33
 52,San Fernando,Delta y Río de la Plata,Luján,Buenos Aires,2026-07-02,0.96,3.0,3.5,0.33
 52,San Fernando,Delta y Río de la Plata,Luján,Buenos Aires,2026-07-03,0.98,3.0,3.5,0.33
@@ -7491,7 +7535,7 @@ sitecode,escala,tramo,rio,provincia,fecha,altura_m,nivel_alerta_m,nivel_evacuaci
 52,San Fernando,Delta y Río de la Plata,Luján,Buenos Aires,2026-12-12,1.6,3.0,3.5,0.33
 52,San Fernando,Delta y Río de la Plata,Luján,Buenos Aires,2026-12-13,1.37,3.0,3.5,0.33
 52,San Fernando,Delta y Río de la Plata,Luján,Buenos Aires,2026-12-14,1.52,3.0,3.5,0.33
-52,San Fernando,Delta y Río de la Plata,Luján,Buenos Aires,2026-12-15,1.06,3.0,3.5,0.33
+52,San Fernando,Delta y Río de la Plata,Luján,Buenos Aires,2026-12-15,1.26,3.0,3.5,0.33
 53,San Isidro,Delta y Río de la Plata,Río de la Plata,Buenos Aires,2026-07-01,0.7,3.0,3.5,0.3
 53,San Isidro,Delta y Río de la Plata,Río de la Plata,Buenos Aires,2026-07-02,2.4,3.0,3.5,0.3
 53,San Isidro,Delta y Río de la Plata,Río de la Plata,Buenos Aires,2026-07-03,0.95,3.0,3.5,0.3
@@ -7659,6 +7703,7 @@ sitecode,escala,tramo,rio,provincia,fecha,altura_m,nivel_alerta_m,nivel_evacuaci
 53,San Isidro,Delta y Río de la Plata,Río de la Plata,Buenos Aires,2026-12-12,1.3,3.0,3.5,0.3
 53,San Isidro,Delta y Río de la Plata,Río de la Plata,Buenos Aires,2026-12-13,1.5,3.0,3.5,0.3
 53,San Isidro,Delta y Río de la Plata,Río de la Plata,Buenos Aires,2026-12-14,1.4,3.0,3.5,0.3
+53,San Isidro,Delta y Río de la Plata,Río de la Plata,Buenos Aires,2026-12-15,1.5,3.0,3.5,0.3
 54,Olivos,Delta y Río de la Plata,Río de la Plata,Buenos Aires,2026-07-01,0.4,3.0,3.8,0.2
 54,Olivos,Delta y Río de la Plata,Río de la Plata,Buenos Aires,2026-07-02,1.1,3.0,3.8,0.2
 54,Olivos,Delta y Río de la Plata,Río de la Plata,Buenos Aires,2026-07-03,0.9,3.0,3.8,0.2
@@ -7823,6 +7868,7 @@ sitecode,escala,tramo,rio,provincia,fecha,altura_m,nivel_alerta_m,nivel_evacuaci
 54,Olivos,Delta y Río de la Plata,Río de la Plata,Buenos Aires,2026-12-12,1.5,3.0,3.8,0.2
 54,Olivos,Delta y Río de la Plata,Río de la Plata,Buenos Aires,2026-12-13,1.7,3.0,3.8,0.2
 54,Olivos,Delta y Río de la Plata,Río de la Plata,Buenos Aires,2026-12-14,1.3,3.0,3.8,0.2
+54,Olivos,Delta y Río de la Plata,Río de la Plata,Buenos Aires,2026-12-15,1.5,3.0,3.8,0.2
 55,Puerto Pilcomayo,Paraguay,Paraguay,Formosa,2026-07-01,3.2,5.35,6.0,1.4
 55,Puerto Pilcomayo,Paraguay,Paraguay,Formosa,2026-07-02,3.19,5.35,6.0,1.4
 55,Puerto Pilcomayo,Paraguay,Paraguay,Formosa,2026-07-03,3.19,5.35,6.0,1.4
@@ -7988,8 +8034,9 @@ sitecode,escala,tramo,rio,provincia,fecha,altura_m,nivel_alerta_m,nivel_evacuaci
 55,Puerto Pilcomayo,Paraguay,Paraguay,Formosa,2026-12-10,6.39,5.35,6.0,1.4
 55,Puerto Pilcomayo,Paraguay,Paraguay,Formosa,2026-12-11,6.55,5.35,6.0,1.4
 55,Puerto Pilcomayo,Paraguay,Paraguay,Formosa,2026-12-12,6.86,5.35,6.0,1.4
-55,Puerto Pilcomayo,Paraguay,Paraguay,Formosa,2026-12-13,7.1,5.35,6.0,1.4
-55,Puerto Pilcomayo,Paraguay,Paraguay,Formosa,2026-12-14,7.28,5.35,6.0,1.4
+55,Puerto Pilcomayo,Paraguay,Paraguay,Formosa,2026-12-13,6.86,5.35,6.0,1.4
+55,Puerto Pilcomayo,Paraguay,Paraguay,Formosa,2026-12-14,6.86,5.35,6.0,1.4
+55,Puerto Pilcomayo,Paraguay,Paraguay,Formosa,2026-12-15,7.53,5.35,6.0,1.4
 57,Puerto Formosa,Paraguay,Paraguay,Formosa,2026-07-01,4.51,7.8,8.3,1.6
 57,Puerto Formosa,Paraguay,Paraguay,Formosa,2026-07-02,4.51,7.8,8.3,1.6
 57,Puerto Formosa,Paraguay,Paraguay,Formosa,2026-07-03,4.52,7.8,8.3,1.6
@@ -8157,6 +8204,7 @@ sitecode,escala,tramo,rio,provincia,fecha,altura_m,nivel_alerta_m,nivel_evacuaci
 57,Puerto Formosa,Paraguay,Paraguay,Formosa,2026-12-12,6.9,7.8,8.3,1.6
 57,Puerto Formosa,Paraguay,Paraguay,Formosa,2026-12-13,7.08,7.8,8.3,1.6
 57,Puerto Formosa,Paraguay,Paraguay,Formosa,2026-12-14,7.27,7.8,8.3,1.6
+57,Puerto Formosa,Paraguay,Paraguay,Formosa,2026-12-15,7.54,7.8,8.3,1.6
 58,Bermejo,Paraguay,Paraguay,Formosa,2026-07-01,3.5,6.5,7.0,
 58,Bermejo,Paraguay,Paraguay,Formosa,2026-07-02,3.65,6.5,7.0,
 58,Bermejo,Paraguay,Paraguay,Formosa,2026-07-03,3.6,6.5,7.0,
@@ -8324,6 +8372,7 @@ sitecode,escala,tramo,rio,provincia,fecha,altura_m,nivel_alerta_m,nivel_evacuaci
 58,Bermejo,Paraguay,Paraguay,Formosa,2026-12-12,5.87,6.5,7.0,
 58,Bermejo,Paraguay,Paraguay,Formosa,2026-12-13,5.98,6.5,7.0,
 58,Bermejo,Paraguay,Paraguay,Formosa,2026-12-14,6.06,6.5,7.0,
+58,Bermejo,Paraguay,Paraguay,Formosa,2026-12-15,6.45,6.5,7.0,
 59,Isla del Cerrito,Paraguay,Paraguay,Chaco,2026-07-01,3.43,,,2.5995
 59,Isla del Cerrito,Paraguay,Paraguay,Chaco,2026-07-02,3.75,,,2.5995
 59,Isla del Cerrito,Paraguay,Paraguay,Chaco,2026-07-03,4.06,,,2.5995
@@ -8473,6 +8522,7 @@ sitecode,escala,tramo,rio,provincia,fecha,altura_m,nivel_alerta_m,nivel_evacuaci
 59,Isla del Cerrito,Paraguay,Paraguay,Chaco,2026-12-12,6.45,,,2.5995
 59,Isla del Cerrito,Paraguay,Paraguay,Chaco,2026-12-13,6.63,,,2.5995
 59,Isla del Cerrito,Paraguay,Paraguay,Chaco,2026-12-14,6.66,,,2.5995
+59,Isla del Cerrito,Paraguay,Paraguay,Chaco,2026-12-15,7.23,,,2.5995
 60,Pepirí Miní,Uruguay,Uruguay,Misiones,2026-07-01,7.33,,,
 60,Pepirí Miní,Uruguay,Uruguay,Misiones,2026-07-02,6.93,,,
 60,Pepirí Miní,Uruguay,Uruguay,Misiones,2026-07-03,12.55,,,
@@ -8974,6 +9024,7 @@ sitecode,escala,tramo,rio,provincia,fecha,altura_m,nivel_alerta_m,nivel_evacuaci
 63,Alba Posse,Uruguay,Uruguay,Misiones,2026-12-12,3.2,,,
 63,Alba Posse,Uruguay,Uruguay,Misiones,2026-12-13,3.25,,,
 63,Alba Posse,Uruguay,Uruguay,Misiones,2026-12-14,3.9,,,
+63,Alba Posse,Uruguay,Uruguay,Misiones,2026-12-15,9.15,,,
 64,Panambí,Uruguay,Uruguay,Misiones,2026-07-01,7.2,,,
 64,Panambí,Uruguay,Uruguay,Misiones,2026-07-02,6.65,,,
 64,Panambí,Uruguay,Uruguay,Misiones,2026-07-03,6.2,,,
@@ -9141,6 +9192,7 @@ sitecode,escala,tramo,rio,provincia,fecha,altura_m,nivel_alerta_m,nivel_evacuaci
 64,Panambí,Uruguay,Uruguay,Misiones,2026-12-12,2.85,,,
 64,Panambí,Uruguay,Uruguay,Misiones,2026-12-13,3.2,,,
 64,Panambí,Uruguay,Uruguay,Misiones,2026-12-14,3.2,,,
+64,Panambí,Uruguay,Uruguay,Misiones,2026-12-15,7.7,,,
 65,San Javier,Uruguay,Uruguay,Misiones,2026-07-01,6.3,8.0,10.0,0.82
 65,San Javier,Uruguay,Uruguay,Misiones,2026-07-02,5.5,8.0,10.0,0.82
 65,San Javier,Uruguay,Uruguay,Misiones,2026-07-03,6.9,8.0,10.0,0.82
@@ -9475,6 +9527,7 @@ sitecode,escala,tramo,rio,provincia,fecha,altura_m,nivel_alerta_m,nivel_evacuaci
 66,Puerto Concepción,Uruguay,Uruguay,Misiones,2026-12-12,2.55,15.5,16.5,0.904
 66,Puerto Concepción,Uruguay,Uruguay,Misiones,2026-12-13,2.57,15.5,16.5,0.904
 66,Puerto Concepción,Uruguay,Uruguay,Misiones,2026-12-14,2.57,15.5,16.5,0.904
+66,Puerto Concepción,Uruguay,Uruguay,Misiones,2026-12-15,7.0,15.5,16.5,0.904
 67,Garruchos,Uruguay,Uruguay,Corrientes,2026-07-01,10.39,12.0,14.0,0.03
 67,Garruchos,Uruguay,Uruguay,Corrientes,2026-07-02,10.02,12.0,14.0,0.03
 67,Garruchos,Uruguay,Uruguay,Corrientes,2026-07-03,8.9,12.0,14.0,0.03
@@ -9642,6 +9695,7 @@ sitecode,escala,tramo,rio,provincia,fecha,altura_m,nivel_alerta_m,nivel_evacuaci
 67,Garruchos,Uruguay,Uruguay,Corrientes,2026-12-12,3.16,12.0,14.0,0.03
 67,Garruchos,Uruguay,Uruguay,Corrientes,2026-12-13,3.0,12.0,14.0,0.03
 67,Garruchos,Uruguay,Uruguay,Corrientes,2026-12-14,3.39,12.0,14.0,0.03
+67,Garruchos,Uruguay,Uruguay,Corrientes,2026-12-15,9.2,12.0,14.0,0.03
 68,Santo Tomé,Uruguay,Uruguay,Corrientes,2026-07-01,9.59,11.5,12.5,1.32
 68,Santo Tomé,Uruguay,Uruguay,Corrientes,2026-07-02,9.75,11.5,12.5,1.32
 68,Santo Tomé,Uruguay,Uruguay,Corrientes,2026-07-03,9.25,11.5,12.5,1.32
@@ -9809,6 +9863,7 @@ sitecode,escala,tramo,rio,provincia,fecha,altura_m,nivel_alerta_m,nivel_evacuaci
 68,Santo Tomé,Uruguay,Uruguay,Corrientes,2026-12-12,4.53,11.5,12.5,1.32
 68,Santo Tomé,Uruguay,Uruguay,Corrientes,2026-12-13,4.46,11.5,12.5,1.32
 68,Santo Tomé,Uruguay,Uruguay,Corrientes,2026-12-14,4.4,11.5,12.5,1.32
+68,Santo Tomé,Uruguay,Uruguay,Corrientes,2026-12-15,7.56,11.5,12.5,1.32
 69,Alvear,Uruguay,Uruguay,Corrientes,2026-07-01,6.21,9.5,11.0,0.89
 69,Alvear,Uruguay,Uruguay,Corrientes,2026-07-02,7.2,9.5,11.0,0.89
 69,Alvear,Uruguay,Uruguay,Corrientes,2026-07-03,7.68,9.5,11.0,0.89
@@ -9976,6 +10031,7 @@ sitecode,escala,tramo,rio,provincia,fecha,altura_m,nivel_alerta_m,nivel_evacuaci
 69,Alvear,Uruguay,Uruguay,Corrientes,2026-12-12,4.2,9.5,11.0,0.89
 69,Alvear,Uruguay,Uruguay,Corrientes,2026-12-13,4.2,9.5,11.0,0.89
 69,Alvear,Uruguay,Uruguay,Corrientes,2026-12-14,4.26,9.5,11.0,0.89
+69,Alvear,Uruguay,Uruguay,Corrientes,2026-12-15,4.61,9.5,11.0,0.89
 70,La Cruz,Uruguay,Uruguay,Corrientes,2026-07-01,6.65,9.5,11.5,0.26
 70,La Cruz,Uruguay,Uruguay,Corrientes,2026-07-02,7.0,9.5,11.5,0.26
 70,La Cruz,Uruguay,Uruguay,Corrientes,2026-07-03,7.5,9.5,11.5,0.26
@@ -10143,6 +10199,7 @@ sitecode,escala,tramo,rio,provincia,fecha,altura_m,nivel_alerta_m,nivel_evacuaci
 70,La Cruz,Uruguay,Uruguay,Corrientes,2026-12-12,4.2,9.5,11.5,0.26
 70,La Cruz,Uruguay,Uruguay,Corrientes,2026-12-13,4.2,9.5,11.5,0.26
 70,La Cruz,Uruguay,Uruguay,Corrientes,2026-12-14,4.2,9.5,11.5,0.26
+70,La Cruz,Uruguay,Uruguay,Corrientes,2026-12-15,4.58,9.5,11.5,0.26
 71,Yapeyú,Uruguay,Uruguay,Corrientes,2026-07-01,5.88,9.5,10.5,0.0
 71,Yapeyú,Uruguay,Uruguay,Corrientes,2026-07-02,6.38,9.5,10.5,0.0
 71,Yapeyú,Uruguay,Uruguay,Corrientes,2026-07-03,7.02,9.5,10.5,0.0
@@ -10310,6 +10367,7 @@ sitecode,escala,tramo,rio,provincia,fecha,altura_m,nivel_alerta_m,nivel_evacuaci
 71,Yapeyú,Uruguay,Uruguay,Corrientes,2026-12-12,3.94,9.5,10.5,0.0
 71,Yapeyú,Uruguay,Uruguay,Corrientes,2026-12-13,3.86,9.5,10.5,0.0
 71,Yapeyú,Uruguay,Uruguay,Corrientes,2026-12-14,3.9,9.5,10.5,0.0
+71,Yapeyú,Uruguay,Uruguay,Corrientes,2026-12-15,4.54,9.5,10.5,0.0
 72,Paso de los Libres,Uruguay,Uruguay,Corrientes,2026-07-01,5.13,7.5,8.5,0.9
 72,Paso de los Libres,Uruguay,Uruguay,Corrientes,2026-07-02,5.76,7.5,8.5,0.9
 72,Paso de los Libres,Uruguay,Uruguay,Corrientes,2026-07-03,6.52,7.5,8.5,0.9
@@ -10477,6 +10535,7 @@ sitecode,escala,tramo,rio,provincia,fecha,altura_m,nivel_alerta_m,nivel_evacuaci
 72,Paso de los Libres,Uruguay,Uruguay,Corrientes,2026-12-12,3.64,7.5,8.5,0.9
 72,Paso de los Libres,Uruguay,Uruguay,Corrientes,2026-12-13,3.55,7.5,8.5,0.9
 72,Paso de los Libres,Uruguay,Uruguay,Corrientes,2026-12-14,3.63,7.5,8.5,0.9
+72,Paso de los Libres,Uruguay,Uruguay,Corrientes,2026-12-15,4.29,7.5,8.5,0.9
 73,Bompland,Uruguay,Uruguay,Corrientes,2026-07-01,4.4,7.9,10.8,0.0
 73,Bompland,Uruguay,Uruguay,Corrientes,2026-07-02,5.0,7.9,10.8,0.0
 73,Bompland,Uruguay,Uruguay,Corrientes,2026-07-03,5.66,7.9,10.8,0.0
@@ -10621,6 +10680,7 @@ sitecode,escala,tramo,rio,provincia,fecha,altura_m,nivel_alerta_m,nivel_evacuaci
 73,Bompland,Uruguay,Uruguay,Corrientes,2026-12-12,3.42,7.9,10.8,0.0
 73,Bompland,Uruguay,Uruguay,Corrientes,2026-12-13,3.3,7.9,10.8,0.0
 73,Bompland,Uruguay,Uruguay,Corrientes,2026-12-14,3.5,7.9,10.8,0.0
+73,Bompland,Uruguay,Uruguay,Corrientes,2026-12-15,4.02,7.9,10.8,0.0
 74,Monte Caseros,Uruguay,Uruguay,Corrientes,2026-07-01,3.79,7.5,8.5,0.8
 74,Monte Caseros,Uruguay,Uruguay,Corrientes,2026-07-02,3.87,7.5,8.5,0.8
 74,Monte Caseros,Uruguay,Uruguay,Corrientes,2026-07-03,4.1,7.5,8.5,0.8
@@ -10788,6 +10848,7 @@ sitecode,escala,tramo,rio,provincia,fecha,altura_m,nivel_alerta_m,nivel_evacuaci
 74,Monte Caseros,Uruguay,Uruguay,Corrientes,2026-12-12,2.92,7.5,8.5,0.8
 74,Monte Caseros,Uruguay,Uruguay,Corrientes,2026-12-13,2.62,7.5,8.5,0.8
 74,Monte Caseros,Uruguay,Uruguay,Corrientes,2026-12-14,3.12,7.5,8.5,0.8
+74,Monte Caseros,Uruguay,Uruguay,Corrientes,2026-12-15,3.72,7.5,8.5,0.8
 75,Mocoretá,Uruguay,Uruguay,Corrientes,2026-07-01,6.48,10.3,12.0,5.24
 75,Mocoretá,Uruguay,Uruguay,Corrientes,2026-07-02,6.35,10.3,12.0,5.24
 75,Mocoretá,Uruguay,Uruguay,Corrientes,2026-07-03,6.42,10.3,12.0,5.24
@@ -10955,6 +11016,7 @@ sitecode,escala,tramo,rio,provincia,fecha,altura_m,nivel_alerta_m,nivel_evacuaci
 75,Mocoretá,Uruguay,Uruguay,Corrientes,2026-12-12,7.76,10.3,12.0,5.24
 75,Mocoretá,Uruguay,Uruguay,Corrientes,2026-12-13,7.56,10.3,12.0,5.24
 75,Mocoretá,Uruguay,Uruguay,Corrientes,2026-12-14,7.34,10.3,12.0,5.24
+75,Mocoretá,Uruguay,Uruguay,Corrientes,2026-12-15,7.36,10.3,12.0,5.24
 76,Federación,Uruguay,Uruguay,Entre Ríos,2026-07-01,0.3,3.9,4.2,
 76,Federación,Uruguay,Uruguay,Entre Ríos,2026-07-02,0.08,3.9,4.2,
 76,Federación,Uruguay,Uruguay,Entre Ríos,2026-07-06,1.31,3.9,4.2,
@@ -11133,6 +11195,7 @@ sitecode,escala,tramo,rio,provincia,fecha,altura_m,nivel_alerta_m,nivel_evacuaci
 77,Salto Grande Arriba,Uruguay,Uruguay,Entre Ríos,2026-12-12,33.78,35.5,36.0,33.0
 77,Salto Grande Arriba,Uruguay,Uruguay,Entre Ríos,2026-12-13,33.45,35.5,36.0,33.0
 77,Salto Grande Arriba,Uruguay,Uruguay,Entre Ríos,2026-12-14,33.25,35.5,36.0,33.0
+77,Salto Grande Arriba,Uruguay,Uruguay,Entre Ríos,2026-12-15,33.13,35.5,36.0,33.0
 78,Salto Grande Abajo,Uruguay,Uruguay,Entre Ríos,2026-07-01,9.62,17.3,17.8,5.6
 78,Salto Grande Abajo,Uruguay,Uruguay,Entre Ríos,2026-07-02,9.76,17.3,17.8,5.6
 78,Salto Grande Abajo,Uruguay,Uruguay,Entre Ríos,2026-07-03,9.81,17.3,17.8,5.6
@@ -11300,6 +11363,7 @@ sitecode,escala,tramo,rio,provincia,fecha,altura_m,nivel_alerta_m,nivel_evacuaci
 78,Salto Grande Abajo,Uruguay,Uruguay,Entre Ríos,2026-12-12,9.56,17.3,17.8,5.6
 78,Salto Grande Abajo,Uruguay,Uruguay,Entre Ríos,2026-12-13,9.51,17.3,17.8,5.6
 78,Salto Grande Abajo,Uruguay,Uruguay,Entre Ríos,2026-12-14,9.26,17.3,17.8,5.6
+78,Salto Grande Abajo,Uruguay,Uruguay,Entre Ríos,2026-12-15,10.59,17.3,17.8,5.6
 79,Concordia,Uruguay,Uruguay,Entre Ríos,2026-07-01,6.16,11.0,12.5,0.88
 79,Concordia,Uruguay,Uruguay,Entre Ríos,2026-07-02,6.46,11.0,12.5,0.88
 79,Concordia,Uruguay,Uruguay,Entre Ríos,2026-07-03,6.54,11.0,12.5,0.88
@@ -11467,6 +11531,7 @@ sitecode,escala,tramo,rio,provincia,fecha,altura_m,nivel_alerta_m,nivel_evacuaci
 79,Concordia,Uruguay,Uruguay,Entre Ríos,2026-12-12,6.4,11.0,12.5,0.88
 79,Concordia,Uruguay,Uruguay,Entre Ríos,2026-12-13,6.36,11.0,12.5,0.88
 79,Concordia,Uruguay,Uruguay,Entre Ríos,2026-12-14,6.24,11.0,12.5,0.88
+79,Concordia,Uruguay,Uruguay,Entre Ríos,2026-12-15,7.3,11.0,12.5,0.88
 80,Colón,Uruguay,Uruguay,Entre Ríos,2026-07-01,3.02,7.1,7.9,0.9
 80,Colón,Uruguay,Uruguay,Entre Ríos,2026-07-02,3.2,7.1,7.9,0.9
 80,Colón,Uruguay,Uruguay,Entre Ríos,2026-07-03,3.66,7.1,7.9,0.9
@@ -11634,6 +11699,7 @@ sitecode,escala,tramo,rio,provincia,fecha,altura_m,nivel_alerta_m,nivel_evacuaci
 80,Colón,Uruguay,Uruguay,Entre Ríos,2026-12-12,3.7,7.1,7.9,0.9
 80,Colón,Uruguay,Uruguay,Entre Ríos,2026-12-13,3.64,7.1,7.9,0.9
 80,Colón,Uruguay,Uruguay,Entre Ríos,2026-12-14,3.48,7.1,7.9,0.9
+80,Colón,Uruguay,Uruguay,Entre Ríos,2026-12-15,3.56,7.1,7.9,0.9
 81,Concepción del Uruguay,Uruguay,Uruguay,Entre Ríos,2026-07-01,2.4,5.3,6.3,0.8
 81,Concepción del Uruguay,Uruguay,Uruguay,Entre Ríos,2026-07-02,2.5,5.3,6.3,0.8
 81,Concepción del Uruguay,Uruguay,Uruguay,Entre Ríos,2026-07-03,3.16,5.3,6.3,0.8
@@ -11801,6 +11867,7 @@ sitecode,escala,tramo,rio,provincia,fecha,altura_m,nivel_alerta_m,nivel_evacuaci
 81,Concepción del Uruguay,Uruguay,Uruguay,Entre Ríos,2026-12-12,2.98,5.3,6.3,0.8
 81,Concepción del Uruguay,Uruguay,Uruguay,Entre Ríos,2026-12-13,2.96,5.3,6.3,0.8
 81,Concepción del Uruguay,Uruguay,Uruguay,Entre Ríos,2026-12-14,2.78,5.3,6.3,0.8
+81,Concepción del Uruguay,Uruguay,Uruguay,Entre Ríos,2026-12-15,2.76,5.3,6.3,0.8
 82,Campichuelo,Uruguay,Uruguay,Entre Ríos,2026-07-01,1.9,5.3,6.3,0.0
 82,Campichuelo,Uruguay,Uruguay,Entre Ríos,2026-07-02,2.04,5.3,6.3,0.0
 82,Campichuelo,Uruguay,Uruguay,Entre Ríos,2026-07-03,2.56,5.3,6.3,0.0
@@ -11968,6 +12035,7 @@ sitecode,escala,tramo,rio,provincia,fecha,altura_m,nivel_alerta_m,nivel_evacuaci
 82,Campichuelo,Uruguay,Uruguay,Entre Ríos,2026-12-12,2.44,5.3,6.3,0.0
 82,Campichuelo,Uruguay,Uruguay,Entre Ríos,2026-12-13,2.26,5.3,6.3,0.0
 82,Campichuelo,Uruguay,Uruguay,Entre Ríos,2026-12-14,2.24,5.3,6.3,0.0
+82,Campichuelo,Uruguay,Uruguay,Entre Ríos,2026-12-15,2.26,5.3,6.3,0.0
 84,Boca Gualeguaychú,Uruguay,Uruguay,Entre Ríos,2026-07-01,1.3,2.9,3.1,
 84,Boca Gualeguaychú,Uruguay,Uruguay,Entre Ríos,2026-07-02,1.56,2.9,3.1,
 84,Boca Gualeguaychú,Uruguay,Uruguay,Entre Ríos,2026-07-03,2.4,2.9,3.1,
@@ -12135,6 +12203,7 @@ sitecode,escala,tramo,rio,provincia,fecha,altura_m,nivel_alerta_m,nivel_evacuaci
 84,Boca Gualeguaychú,Uruguay,Uruguay,Entre Ríos,2026-12-12,2.1,2.9,3.1,
 84,Boca Gualeguaychú,Uruguay,Uruguay,Entre Ríos,2026-12-13,1.8,2.9,3.1,
 84,Boca Gualeguaychú,Uruguay,Uruguay,Entre Ríos,2026-12-14,1.7,2.9,3.1,
+84,Boca Gualeguaychú,Uruguay,Uruguay,Entre Ríos,2026-12-15,1.6,2.9,3.1,
 85,Buenos Aires,Delta y Río de la Plata,Río de la Plata,Buenos Aires,2026-07-01,2.37,3.3,3.9,0.21
 85,Buenos Aires,Delta y Río de la Plata,Río de la Plata,Buenos Aires,2026-07-02,0.9,3.3,3.9,0.21
 85,Buenos Aires,Delta y Río de la Plata,Río de la Plata,Buenos Aires,2026-07-03,0.95,3.3,3.9,0.21
@@ -12302,7 +12371,7 @@ sitecode,escala,tramo,rio,provincia,fecha,altura_m,nivel_alerta_m,nivel_evacuaci
 85,Buenos Aires,Delta y Río de la Plata,Río de la Plata,Buenos Aires,2026-12-12,1.616,3.3,3.9,0.21
 85,Buenos Aires,Delta y Río de la Plata,Río de la Plata,Buenos Aires,2026-12-13,1.305,3.3,3.9,0.21
 85,Buenos Aires,Delta y Río de la Plata,Río de la Plata,Buenos Aires,2026-12-14,1.476,3.3,3.9,0.21
-85,Buenos Aires,Delta y Río de la Plata,Río de la Plata,Buenos Aires,2026-12-15,1.234,3.3,3.9,0.21
+85,Buenos Aires,Delta y Río de la Plata,Río de la Plata,Buenos Aires,2026-12-15,1.177,3.3,3.9,0.21
 86,La Plata,Delta y Río de la Plata,Río de la Plata,Buenos Aires,2026-07-01,0.49,2.5,2.8,0.3
 86,La Plata,Delta y Río de la Plata,Río de la Plata,Buenos Aires,2026-07-02,2.5,2.5,2.8,0.3
 86,La Plata,Delta y Río de la Plata,Río de la Plata,Buenos Aires,2026-07-03,2.5,2.5,2.8,0.3
@@ -12467,6 +12536,8 @@ sitecode,escala,tramo,rio,provincia,fecha,altura_m,nivel_alerta_m,nivel_evacuaci
 86,La Plata,Delta y Río de la Plata,Río de la Plata,Buenos Aires,2026-12-11,1.96,2.5,2.8,0.3
 86,La Plata,Delta y Río de la Plata,Río de la Plata,Buenos Aires,2026-12-12,1.96,2.5,2.8,0.3
 86,La Plata,Delta y Río de la Plata,Río de la Plata,Buenos Aires,2026-12-13,1.3,2.5,2.8,0.3
+86,La Plata,Delta y Río de la Plata,Río de la Plata,Buenos Aires,2026-12-14,0.9,2.5,2.8,0.3
+86,La Plata,Delta y Río de la Plata,Río de la Plata,Buenos Aires,2026-12-15,0.9,2.5,2.8,0.3
 99,Gualeguaychú,Uruguay,Uruguay,Entre Ríos,2026-07-01,1.56,3.5,3.8,0.72
 99,Gualeguaychú,Uruguay,Uruguay,Entre Ríos,2026-07-02,1.7,3.5,3.8,0.72
 99,Gualeguaychú,Uruguay,Uruguay,Entre Ríos,2026-07-03,2.62,3.5,3.8,0.72
@@ -12634,3 +12705,4 @@ sitecode,escala,tramo,rio,provincia,fecha,altura_m,nivel_alerta_m,nivel_evacuaci
 99,Gualeguaychú,Uruguay,Uruguay,Entre Ríos,2026-12-12,2.16,3.5,3.8,0.72
 99,Gualeguaychú,Uruguay,Uruguay,Entre Ríos,2026-12-13,1.9,3.5,3.8,0.72
 99,Gualeguaychú,Uruguay,Uruguay,Entre Ríos,2026-12-14,1.8,3.5,3.8,0.72
+99,Gualeguaychú,Uruguay,Uruguay,Entre Ríos,2026-12-15,1.78,3.5,3.8,0.72

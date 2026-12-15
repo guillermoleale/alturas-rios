@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-15T09:16-03:00",
+  "actualizado": "2026-12-15T13:20-03:00",
   "fuente": "INA, Sistema de Alerta Hidrológico (https://alerta.ina.gob.ar/pub/datos/), red escalas Prefectura Nacional (redId 10), variable 2 (altura hidrométrica)",
   "correcciones": [
     "Empedrado, 22/9 a 2/10/2026: las lecturas de las 9 h eran ceros o errores; se usó la de las 0 h.",
@@ -10,9 +10,24 @@
       "escala": "Libertador",
       "fecha": "2026-08-22",
       "valor": 78.91
+    },
+    {
+      "escala": "Pepirí Miní",
+      "fecha": "2026-12-15",
+      "valor": 12.42
+    },
+    {
+      "escala": "El Soberbio",
+      "fecha": "2026-12-15",
+      "valor": 9.4
+    },
+    {
+      "escala": "San Javier",
+      "fecha": "2026-12-15",
+      "valor": 8.14
     }
   ],
   "fallas_ultima_corrida": [],
   "hasta": "2026-12-15",
-  "lecturas": 12635
+  "lecturas": 12707
 }
