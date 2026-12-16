@@ -7535,7 +7535,8 @@ sitecode,escala,tramo,rio,provincia,fecha,altura_m,nivel_alerta_m,nivel_evacuaci
 52,San Fernando,Delta y Río de la Plata,Luján,Buenos Aires,2026-12-12,1.6,3.0,3.5,0.33
 52,San Fernando,Delta y Río de la Plata,Luján,Buenos Aires,2026-12-13,1.37,3.0,3.5,0.33
 52,San Fernando,Delta y Río de la Plata,Luján,Buenos Aires,2026-12-14,1.52,3.0,3.5,0.33
-52,San Fernando,Delta y Río de la Plata,Luján,Buenos Aires,2026-12-15,1.26,3.0,3.5,0.33
+52,San Fernando,Delta y Río de la Plata,Luján,Buenos Aires,2026-12-15,1.91,3.0,3.5,0.33
+52,San Fernando,Delta y Río de la Plata,Luján,Buenos Aires,2026-12-16,1.59,3.0,3.5,0.33
 53,San Isidro,Delta y Río de la Plata,Río de la Plata,Buenos Aires,2026-07-01,0.7,3.0,3.5,0.3
 53,San Isidro,Delta y Río de la Plata,Río de la Plata,Buenos Aires,2026-07-02,2.4,3.0,3.5,0.3
 53,San Isidro,Delta y Río de la Plata,Río de la Plata,Buenos Aires,2026-07-03,0.95,3.0,3.5,0.3
@@ -8034,8 +8035,8 @@ sitecode,escala,tramo,rio,provincia,fecha,altura_m,nivel_alerta_m,nivel_evacuaci
 55,Puerto Pilcomayo,Paraguay,Paraguay,Formosa,2026-12-10,6.39,5.35,6.0,1.4
 55,Puerto Pilcomayo,Paraguay,Paraguay,Formosa,2026-12-11,6.55,5.35,6.0,1.4
 55,Puerto Pilcomayo,Paraguay,Paraguay,Formosa,2026-12-12,6.86,5.35,6.0,1.4
-55,Puerto Pilcomayo,Paraguay,Paraguay,Formosa,2026-12-13,6.86,5.35,6.0,1.4
-55,Puerto Pilcomayo,Paraguay,Paraguay,Formosa,2026-12-14,6.86,5.35,6.0,1.4
+55,Puerto Pilcomayo,Paraguay,Paraguay,Formosa,2026-12-13,7.03,5.35,6.0,1.4
+55,Puerto Pilcomayo,Paraguay,Paraguay,Formosa,2026-12-14,7.2,5.35,6.0,1.4
 55,Puerto Pilcomayo,Paraguay,Paraguay,Formosa,2026-12-15,7.53,5.35,6.0,1.4
 57,Puerto Formosa,Paraguay,Paraguay,Formosa,2026-07-01,4.51,7.8,8.3,1.6
 57,Puerto Formosa,Paraguay,Paraguay,Formosa,2026-07-02,4.51,7.8,8.3,1.6
@@ -12371,7 +12372,8 @@ sitecode,escala,tramo,rio,provincia,fecha,altura_m,nivel_alerta_m,nivel_evacuaci
 85,Buenos Aires,Delta y Río de la Plata,Río de la Plata,Buenos Aires,2026-12-12,1.616,3.3,3.9,0.21
 85,Buenos Aires,Delta y Río de la Plata,Río de la Plata,Buenos Aires,2026-12-13,1.305,3.3,3.9,0.21
 85,Buenos Aires,Delta y Río de la Plata,Río de la Plata,Buenos Aires,2026-12-14,1.476,3.3,3.9,0.21
-85,Buenos Aires,Delta y Río de la Plata,Río de la Plata,Buenos Aires,2026-12-15,1.177,3.3,3.9,0.21
+85,Buenos Aires,Delta y Río de la Plata,Río de la Plata,Buenos Aires,2026-12-15,1.856,3.3,3.9,0.21
+85,Buenos Aires,Delta y Río de la Plata,Río de la Plata,Buenos Aires,2026-12-16,1.48,3.3,3.9,0.21
 86,La Plata,Delta y Río de la Plata,Río de la Plata,Buenos Aires,2026-07-01,0.49,2.5,2.8,0.3
 86,La Plata,Delta y Río de la Plata,Río de la Plata,Buenos Aires,2026-07-02,2.5,2.5,2.8,0.3
 86,La Plata,Delta y Río de la Plata,Río de la Plata,Buenos Aires,2026-07-03,2.5,2.5,2.8,0.3
