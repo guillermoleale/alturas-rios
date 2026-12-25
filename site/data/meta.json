@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-24T19:56-03:00",
+  "actualizado": "2026-12-25T12:53-03:00",
   "fuente": "INA, Sistema de Alerta Hidrológico (https://alerta.ina.gob.ar/pub/datos/), red escalas Prefectura Nacional (redId 10), variable 2 (altura hidrométrica)",
   "correcciones": [
     "Empedrado, 22/9 a 2/10/2026: las lecturas de las 9 h eran ceros o errores; se usó la de las 0 h.",
@@ -163,6 +163,6 @@
     }
   ],
   "fallas_ultima_corrida": [],
-  "hasta": "2026-12-24",
-  "lecturas": 13393
+  "hasta": "2026-12-25",
+  "lecturas": 13395
 }
