@@ -181,7 +181,7 @@ sitecode,escala,tramo,rio,provincia,fecha,altura_m,nivel_alerta_m,nivel_evacuaci
 8,Andresito,Alto Paraná e Iguazú,Iguazú,Misiones,2026-12-27,1.1,10.5,13.5,0.16
 8,Andresito,Alto Paraná e Iguazú,Iguazú,Misiones,2026-12-28,1.0,10.5,13.5,0.16
 8,Andresito,Alto Paraná e Iguazú,Iguazú,Misiones,2026-12-29,2.1,10.5,13.5,0.16
-8,Andresito,Alto Paraná e Iguazú,Iguazú,Misiones,2026-12-30,0.7,10.5,13.5,0.16
+8,Andresito,Alto Paraná e Iguazú,Iguazú,Misiones,2026-12-30,1.4,10.5,13.5,0.16
 8,Andresito,Alto Paraná e Iguazú,Iguazú,Misiones,2026-12-31,0.7,10.5,13.5,0.16
 9,Puerto Iguazú,Alto Paraná e Iguazú,Paraná,Misiones,2026-07-01,16.0,25.0,28.0,9.4
 9,Puerto Iguazú,Alto Paraná e Iguazú,Paraná,Misiones,2026-07-02,18.0,25.0,28.0,9.4
@@ -8254,7 +8254,7 @@ sitecode,escala,tramo,rio,provincia,fecha,altura_m,nivel_alerta_m,nivel_evacuaci
 52,San Fernando,Delta y Río de la Plata,Luján,Buenos Aires,2026-12-28,1.72844,3.0,3.5,0.33
 52,San Fernando,Delta y Río de la Plata,Luján,Buenos Aires,2026-12-29,1.62953,3.0,3.5,0.33
 52,San Fernando,Delta y Río de la Plata,Luján,Buenos Aires,2026-12-30,3.25996,3.0,3.5,0.33
-52,San Fernando,Delta y Río de la Plata,Luján,Buenos Aires,2026-12-31,1.6,3.0,3.5,0.33
+52,San Fernando,Delta y Río de la Plata,Luján,Buenos Aires,2026-12-31,1.11998,3.0,3.5,0.33
 53,San Isidro,Delta y Río de la Plata,Río de la Plata,Buenos Aires,2026-07-01,0.7,3.0,3.5,0.3
 53,San Isidro,Delta y Río de la Plata,Río de la Plata,Buenos Aires,2026-07-02,2.4,3.0,3.5,0.3
 53,San Isidro,Delta y Río de la Plata,Río de la Plata,Buenos Aires,2026-07-03,0.95,3.0,3.5,0.3
@@ -13555,7 +13555,7 @@ sitecode,escala,tramo,rio,provincia,fecha,altura_m,nivel_alerta_m,nivel_evacuaci
 85,Buenos Aires,Delta y Río de la Plata,Río de la Plata,Buenos Aires,2026-12-28,1.802,3.3,3.9,0.21
 85,Buenos Aires,Delta y Río de la Plata,Río de la Plata,Buenos Aires,2026-12-29,1.752,3.3,3.9,0.21
 85,Buenos Aires,Delta y Río de la Plata,Río de la Plata,Buenos Aires,2026-12-30,3.356,3.3,3.9,0.21
-85,Buenos Aires,Delta y Río de la Plata,Río de la Plata,Buenos Aires,2026-12-31,1.439,3.3,3.9,0.21
+85,Buenos Aires,Delta y Río de la Plata,Río de la Plata,Buenos Aires,2026-12-31,0.902,3.3,3.9,0.21
 86,La Plata,Delta y Río de la Plata,Río de la Plata,Buenos Aires,2026-07-01,0.49,2.5,2.8,0.3
 86,La Plata,Delta y Río de la Plata,Río de la Plata,Buenos Aires,2026-07-02,2.5,2.5,2.8,0.3
 86,La Plata,Delta y Río de la Plata,Río de la Plata,Buenos Aires,2026-07-03,2.5,2.5,2.8,0.3
